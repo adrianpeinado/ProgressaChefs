@@ -1,0 +1,55 @@
+.tarjeta {
+  background-color: white;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 12px;
+}
+ 
+.tarjeta h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+ 
+.tarjeta-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+ 
+.etiqueta {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+ 
+.diseno {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+ 
+.frontend {
+  background-color: #e4e1fb;
+  color: #5b52d6;
+}
+ 
+.docs {
+  background-color: #d5f3ea;
+  color: #15803d;
+}
+ 
+.backend {
+  background-color: #fde9c8;
+  color: #b45309;
+}
+ 
+.bug {
+  background-color: #fcdcdc;
+  color: #dc2626;
+}
+ 
+.completada h3 {
+  text-decoration: line-through;
+  color: #777777;
+}
