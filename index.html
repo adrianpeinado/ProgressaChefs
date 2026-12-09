@@ -1,82 +1,129 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>TaskFlow</title>
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/estilos-mario.css">
-  <link rel="stylesheet" href="css/estilos-companero.css">
+<meta charset="UTF-8">
+<title>TaskFlow</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/estilos-mario.css">
+<link rel="stylesheet" href="css/estilos-companero.css">
 </head>
 <body>
-
+ 
   <div class="app">
-
+ 
     <aside class="sidebar">
-      <div class="logo">
-        <span class="logo-icono">✔</span>
-        <span class="logo-texto">TaskFlow</span>
-      </div>
-
+<div class="logo">
+<span class="logo-icono">✔</span>
+<span class="logo-texto">TaskFlow</span>
+</div>
+ 
       <nav class="menu">
-        <a href="#" class="menu-item activo">🏠 Inicio</a>
-        <a href="#" class="menu-item">📊 Estadísticas</a>
-        <a href="#" class="menu-item">⚙️ Configuración</a>
-        <a href="#" class="menu-item">ℹ️ Acerca de</a>
-      </nav>
-
+<a href="#" class="menu-item activo">🏠 Inicio</a>
+<a href="#" class="menu-item">📊 Estadísticas</a>
+<a href="#" class="menu-item">⚙️ Configuración</a>
+<a href="#" class="menu-item">ℹ️ Acerca de</a>
+</nav>
+ 
       <div class="sidebar-pie">
-        <div class="cohete">🚀</div>
-        <p>¡Organiza, avanza y alcanza tus objetivos!</p>
-      </div>
-    </aside>
-
+<div class="cohete">🚀</div>
+<p>¡Organiza, avanza y alcanza tus objetivos!</p>
+</div>
+</aside>
+ 
     <main class="main">
-
+ 
       <header class="cabecera">
-        <input type="text" class="buscador" placeholder="🔍 Buscar tareas...">
-        <div class="cabecera-usuario">
-          <div class="campana">🔔<span class="aviso">2</span></div>
-          <div class="avatar">JD</div>
-        </div>
-      </header>
-
+<input type="text" class="buscador" placeholder="🔍 Buscar tareas...">
+<div class="cabecera-usuario">
+<div class="campana">🔔<span class="aviso">2</span></div>
+<div class="avatar">JD</div>
+</div>
+</header>
+ 
       <div class="contenido">
-
+ 
         <div class="izquierda">
-
+ 
           <section class="tablero">
-
+ 
             <article class="columna por-hacer">
-              <div class="columna-cabecera">
-                <h2>Por hacer</h2>
-                <span class="contador">3</span>
-              </div>
-            </article>
-
+<div class="columna-cabecera">
+<h2>Por hacer</h2>
+<span class="contador">3</span>
+</div>
+ 
+              <div class="tarjeta">
+<h3>Diseñar la nueva interfaz</h3>
+<div class="tarjeta-info">
+<span>📅 Vie, 25 Abr</span>
+<span class="etiqueta diseno">Diseño</span>
+</div>
+</div>
+ 
+              <div class="tarjeta">
+<h3>Implementar modo oscuro</h3>
+<div class="tarjeta-info">
+<span>📅 Lun, 28 Abr</span>
+<span class="etiqueta frontend">Frontend</span>
+</div>
+</div>
+ 
+              <div class="tarjeta">
+<h3>Revisar documentación</h3>
+<div class="tarjeta-info">
+<span>📅 Mar, 29 Abr</span>
+<span class="etiqueta docs">Docs</span>
+</div>
+</div>
+</article>
+ 
             <article class="columna en-proceso">
-              <div class="columna-cabecera">
-                <h2>En proceso</h2>
-                <span class="contador">2</span>
-              </div>
-            </article>
-
+<div class="columna-cabecera">
+<h2>En proceso</h2>
+<span class="contador">2</span>
+</div>
+ 
+              <div class="tarjeta">
+<h3>Optimizar rendimiento</h3>
+<div class="tarjeta-info">
+<span>📅 Vie, 25 Abr</span>
+<span class="etiqueta backend">Backend</span>
+</div>
+</div>
+ 
+              <div class="tarjeta">
+<h3>Corregir errores del login</h3>
+<div class="tarjeta-info">
+<span>📅 Sáb, 26 Abr</span>
+<span class="etiqueta bug">Bug</span>
+</div>
+</div>
+</article>
+ 
             <article class="columna completadas">
-              <div class="columna-cabecera">
-                <h2>Completadas</h2>
-                <span class="contador">1</span>
-              </div>
-            </article>
-
+<div class="columna-cabecera">
+<h2>Completadas</h2>
+<span class="contador">1</span>
+</div>
+ 
+              <div class="tarjeta completada">
+<h3>✅ Crear base de datos</h3>
+<div class="tarjeta-info">
+<span>📅 Mié, 23 Abr</span>
+</div>
+</div>
+</article>
+ 
           </section>
-        </div>
-
+</div>
+ 
         <aside class="derecha">
-        </aside>
-
+</aside>
+ 
       </div>
-    </main>
-
+</main>
+ 
   </div>
-
+ 
 </body>
 </html>
