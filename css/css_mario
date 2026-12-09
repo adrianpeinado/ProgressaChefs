@@ -1,0 +1,53 @@
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.buscador {
+  width: 500px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: white;
+  font-size: 16px;
+}
+
+.cabecera-usuario {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.campana {
+  position: relative;
+  font-size: 26px;
+}
+
+.aviso {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #e5484d;
+  color: white;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  background-color: #6c63e0;
+  color: white;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
