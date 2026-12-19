@@ -1,0 +1,216 @@
+/* Prueba de carga */
+body {
+  background-color: #eef2ff;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* Base */
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #1e293b;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.main {
+  flex: 1;
+  padding: 24px;
+}
+
+/* Cabecera (Mario) */
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.buscador {
+  width: 500px;
+  max-width: 100%;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ffffff;
+  font-size: 16px;
+}
+
+.cabecera-usuario {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.campana {
+  position: relative;
+  font-size: 26px;
+}
+
+.aviso {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background-color: #e5484d;
+  color: #ffffff;
+  font-size: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  background-color: #6c63e0;
+  color: #ffffff;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Tablero, tarjetas y panel derecho (Adrián) */
+.contenido {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 12px;
+}
+
+.tarjeta h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.tarjeta-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.etiqueta {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.diseno { background-color: #dbeafe; color: #2563eb; }
+.frontend { background-color: #e4e1fb; color: #5b52d6; }
+.docs { background-color: #d5f3ea; color: #15803d; }
+.backend { background-color: #fde9c8; color: #b45309; }
+.bug { background-color: #fcdcdc; color: #dc2626; }
+.completada h3 { text-decoration: line-through; color: #777777; }
+
+.derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel-progreso,
+.panel-categorias,
+.tarjeta-animo {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.panel-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.panel-cabecera h2,
+.panel-categorias h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.anillo-progreso {
+  width: 132px;
+  height: 132px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: conic-gradient(#16a34a var(--progreso, 33%), #e5e7eb 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.anillo-centro {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.porcentaje {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.resumen-progreso {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+.lista-categorias {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.lista-categorias li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cat-total {
+  margin-left: auto;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.punto { width: 8px; height: 8px; border-radius: 50%; }
+.punto-diseno { background-color: #2563eb; }
+.punto-backend { background-color: #d97706; }
+.punto-frontend { background-color: #6c63e0; }
+.punto-docs { background-color: #16a34a; }
+.punto-bug { background-color: #dc2626; }
+
+.tarjeta-animo { text-align: center; }
+.trofeo { font-size: 36px; margin-bottom: 8px; }
+.tarjeta-animo h3 { margin: 0 0 4px; font-size: 18px; color: #4f46e5; }
+.tarjeta-animo p { margin: 0; font-size: 13px; color: #6b7280; }
