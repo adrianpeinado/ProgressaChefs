@@ -214,3 +214,137 @@ body {
 .trofeo { font-size: 36px; margin-bottom: 8px; }
 .tarjeta-animo h3 { margin: 0 0 4px; font-size: 18px; color: #4f46e5; }
 .tarjeta-animo p { margin: 0; font-size: 13px; color: #6b7280; }
+
+.contenido {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 24px;
+  align-items: start;
+}
+
+.derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.panel-progreso,
+.panel-categorias,
+.tarjeta-animo {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+.panel-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.panel-cabecera h2,
+.panel-categorias h2 {
+  font-size: 16px;
+  margin: 0;
+  color: #111827;
+}
+
+/* 1. Panel del progreso */
+.anillo-progreso {
+  width: 132px;
+  height: 132px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background: conic-gradient(#16a34a var(--progreso, 33%), #e5e7eb 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.anillo-centro {
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.porcentaje {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.resumen-progreso {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* 2. Lista de categorías */
+.lista-categorias {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.lista-categorias li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cat-total {
+  margin-left: auto;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.punto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.punto-diseno { background-color: #2563eb; }
+.punto-backend { background-color: #d97706; }
+.punto-frontend { background-color: #6c63e0; }
+.punto-docs { background-color: #16a34a; }
+.punto-bug { background-color: #dc2626; }
+
+/* 3. Mensaje de "¡Tú puedes!" */
+.tarjeta-animo {
+  text-align: center;
+}
+
+.trofeo {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.tarjeta-animo h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  color: #4f46e5;
+}
+
+.tarjeta-animo p {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+@media (max-width: 1024px) {
+  .contenido {
+    grid-template-columns: 1fr;
+  }
+}
