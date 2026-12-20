@@ -1,11 +1,15 @@
-/* Prueba de carga */
-body {
-  background-color: #eef2ff;
+* {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* Base */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef0f8;
+  color: #1f2340;
+}
+
 .app {
   display: flex;
   min-height: 100vh;
@@ -13,9 +17,68 @@ body {
 
 .sidebar {
   width: 240px;
-  background-color: #1e293b;
-  color: #ffffff;
-  padding: 20px;
+  background-color: #2b2f4f;
+  color: white;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.logo-icono {
+  background-color: #3b82f6;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.logo-texto {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menu-item {
+  color: white;
+  text-decoration: none;
+  padding: 14px 16px;
+  border-radius: 12px;
+  font-size: 17px;
+}
+
+.menu-item.activo {
+  background-color: #6c63e0;
+  font-weight: bold;
+}
+
+.sidebar-pie {
+  margin-top: auto;
+  text-align: center;
+}
+
+.cohete {
+  font-size: 80px;
+  margin-bottom: 16px;
+}
+
+.sidebar-pie p {
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .main {
@@ -23,7 +86,6 @@ body {
   padding: 24px;
 }
 
-/* Cabecera (Mario) */
 .cabecera {
   display: flex;
   justify-content: space-between;
@@ -37,7 +99,7 @@ body {
   padding: 14px 20px;
   border: none;
   border-radius: 12px;
-  background-color: #ffffff;
+  background-color: white;
   font-size: 16px;
 }
 
@@ -57,7 +119,7 @@ body {
   top: -6px;
   right: -8px;
   background-color: #e5484d;
-  color: #ffffff;
+  color: white;
   font-size: 12px;
   width: 18px;
   height: 18px;
@@ -69,7 +131,7 @@ body {
 
 .avatar {
   background-color: #6c63e0;
-  color: #ffffff;
+  color: white;
   width: 46px;
   height: 46px;
   border-radius: 50%;
@@ -79,16 +141,149 @@ body {
   font-weight: bold;
 }
 
-/* Tablero, tarjetas y panel derecho (Adrián) */
 .contenido {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 280px;
+  grid-template-columns: minmax(0, 1fr) 290px;
   gap: 24px;
   align-items: start;
 }
 
+.izquierda {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e4e1fb;
+  border-radius: 16px;
+  padding: 28px 32px;
+}
+
+.banner-texto h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.banner-texto p {
+  font-size: 17px;
+  color: #4b5563;
+}
+
+.banner-avion {
+  font-size: 56px;
+}
+
+.nueva-tarea {
+  background-color: white;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.nueva-tarea-titulo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.nueva-tarea-titulo h2 {
+  font-size: 18px;
+}
+
+.icono-mas {
+  background-color: #6c63e0;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.nueva-tarea-form {
+  display: flex;
+  gap: 12px;
+}
+
+.input-tarea {
+  flex: 1;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.select-tarea {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background-color: white;
+  font-size: 15px;
+}
+
+.boton-anadir {
+  background-color: #6c63e0;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.tablero {
+  display: flex;
+  gap: 16px;
+}
+
+.columna {
+  flex: 1;
+  border-radius: 16px;
+  padding: 16px;
+  min-height: 420px;
+}
+
+.por-hacer {
+  background-color: #dbeafe;
+}
+
+.en-proceso {
+  background-color: #d5f3ea;
+}
+
+.completadas {
+  background-color: #e1f5d8;
+}
+
+.columna-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.columna-cabecera h2 {
+  font-size: 18px;
+}
+
+.contador {
+  background-color: white;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
 .tarjeta {
-  background-color: #ffffff;
+  background-color: white;
   border-radius: 12px;
   padding: 14px;
   margin-top: 12px;
@@ -118,7 +313,11 @@ body {
 .docs { background-color: #d5f3ea; color: #15803d; }
 .backend { background-color: #fde9c8; color: #b45309; }
 .bug { background-color: #fcdcdc; color: #dc2626; }
-.completada h3 { text-decoration: line-through; color: #777777; }
+
+.completada h3 {
+  text-decoration: line-through;
+  color: #777777;
+}
 
 .derecha {
   display: flex;
@@ -129,7 +328,7 @@ body {
 .panel-progreso,
 .panel-categorias,
 .tarjeta-animo {
-  background-color: #ffffff;
+  background-color: white;
   border-radius: 16px;
   padding: 20px;
 }
@@ -144,7 +343,6 @@ body {
 .panel-cabecera h2,
 .panel-categorias h2 {
   font-size: 16px;
-  margin: 0;
 }
 
 .anillo-progreso {
@@ -162,7 +360,7 @@ body {
   width: 104px;
   height: 104px;
   border-radius: 50%;
-  background-color: #ffffff;
+  background-color: white;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -170,21 +368,18 @@ body {
 
 .porcentaje {
   font-size: 26px;
-  font-weight: 700;
-  color: #1f2937;
+  font-weight: bold;
 }
 
 .resumen-progreso {
   text-align: center;
   font-size: 13px;
   color: #6b7280;
-  margin: 0;
 }
 
 .lista-categorias {
   list-style: none;
-  padding: 0;
-  margin: 12px 0 0;
+  margin-top: 12px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -200,113 +395,7 @@ body {
 .cat-total {
   margin-left: auto;
   color: #6b7280;
-  font-weight: 600;
-}
-
-.punto { width: 8px; height: 8px; border-radius: 50%; }
-.punto-diseno { background-color: #2563eb; }
-.punto-backend { background-color: #d97706; }
-.punto-frontend { background-color: #6c63e0; }
-.punto-docs { background-color: #16a34a; }
-.punto-bug { background-color: #dc2626; }
-
-.tarjeta-animo { text-align: center; }
-.trofeo { font-size: 36px; margin-bottom: 8px; }
-.tarjeta-animo h3 { margin: 0 0 4px; font-size: 18px; color: #4f46e5; }
-.tarjeta-animo p { margin: 0; font-size: 13px; color: #6b7280; }
-
-.contenido {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 290px;
-  gap: 24px;
-  align-items: start;
-}
-
-.derecha {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-.panel-progreso,
-.panel-categorias,
-.tarjeta-animo {
-  background-color: #ffffff;
-  border-radius: 16px;
-  padding: 20px;
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
-}
-
-.panel-cabecera {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 16px;
-}
-
-.panel-cabecera h2,
-.panel-categorias h2 {
-  font-size: 16px;
-  margin: 0;
-  color: #111827;
-}
-
-/* 1. Panel del progreso */
-.anillo-progreso {
-  width: 132px;
-  height: 132px;
-  margin: 0 auto 14px;
-  border-radius: 50%;
-  background: conic-gradient(#16a34a var(--progreso, 33%), #e5e7eb 0);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.anillo-centro {
-  width: 104px;
-  height: 104px;
-  border-radius: 50%;
-  background-color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.porcentaje {
-  font-size: 26px;
-  font-weight: 700;
-  color: #1f2937;
-}
-
-.resumen-progreso {
-  text-align: center;
-  font-size: 13px;
-  color: #6b7280;
-  margin: 0;
-}
-
-/* 2. Lista de categorías */
-.lista-categorias {
-  list-style: none;
-  padding: 0;
-  margin: 12px 0 0;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  font-size: 14px;
-}
-
-.lista-categorias li {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.cat-total {
-  margin-left: auto;
-  color: #6b7280;
-  font-weight: 600;
+  font-weight: bold;
 }
 
 .punto {
@@ -321,7 +410,6 @@ body {
 .punto-docs { background-color: #16a34a; }
 .punto-bug { background-color: #dc2626; }
 
-/* 3. Mensaje de "¡Tú puedes!" */
 .tarjeta-animo {
   text-align: center;
 }
@@ -332,19 +420,12 @@ body {
 }
 
 .tarjeta-animo h3 {
-  margin: 0 0 4px;
   font-size: 18px;
   color: #4f46e5;
+  margin-bottom: 4px;
 }
 
 .tarjeta-animo p {
-  margin: 0;
   font-size: 13px;
   color: #6b7280;
-}
-
-@media (max-width: 1024px) {
-  .contenido {
-    grid-template-columns: 1fr;
-  }
 }
